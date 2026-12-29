@@ -230,6 +230,12 @@ a:focus-visible {
   transform-origin: left;
 }
 
+/* One heading for the whole name; each .name inside it is a line. */
+.full-name {
+  margin: 0;
+  font: inherit;
+}
+
 .name {
   display: flex;
   color: var(--ink);
